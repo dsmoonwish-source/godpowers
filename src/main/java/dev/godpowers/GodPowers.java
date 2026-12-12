@@ -13,7 +13,7 @@ public class GodPowers {
     }
 
     private void registerPayloads(RegisterPayloadHandlersEvent event) {
-        event.registrar("2")
+        event.registrar("3")
                 .playToServer(ActionPayload.TYPE, ActionPayload.CODEC, Powers::handle)
                 .playToClient(FxPayload.TYPE, FxPayload.CODEC, (fx, context) -> ClientFx.handle(fx));
     }

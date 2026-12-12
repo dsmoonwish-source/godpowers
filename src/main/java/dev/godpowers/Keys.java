@@ -16,7 +16,8 @@ import net.neoforged.neoforge.client.settings.KeyConflictContext;
 @EventBusSubscriber(modid = GodPowers.MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public final class Keys {
     static final KeyMapping USE = key("use", GLFW.GLFW_KEY_R);
-    static final KeyMapping NEXT = key("next", GLFW.GLFW_KEY_C);
+    static final KeyMapping WHEEL = key("wheel", GLFW.GLFW_KEY_X);
+    static final KeyMapping STOP = key("stop", GLFW.GLFW_KEY_J);
     static final KeyMapping THROW = key("throw", GLFW.GLFW_KEY_V);
 
     private static KeyMapping key(String name, int code) {
@@ -27,7 +28,8 @@ public final class Keys {
     @SubscribeEvent
     static void register(RegisterKeyMappingsEvent event) {
         event.register(USE);
-        event.register(NEXT);
+        event.register(WHEEL);
+        event.register(STOP);
         event.register(THROW);
     }
 

@@ -8,7 +8,7 @@ import net.minecraft.resources.ResourceLocation;
 
 /** Server to client: visual effects and state. */
 public record FxPayload(int kind, int id, double x, double y, double z) implements CustomPacketPayload {
-    public static final int GOD = 0, LASER = 1, HOLD = 2, RING = 3;
+    public static final int GOD = 0, LASER = 1, HOLD = 2, RING = 3, TIME = 4, AURA = 5;
 
     public static final Type<FxPayload> TYPE =
             new Type<>(ResourceLocation.fromNamespaceAndPath(GodPowers.MODID, "fx"));

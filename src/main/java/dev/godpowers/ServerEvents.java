@@ -4,6 +4,9 @@ import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.DamageTypeTags;
+import net.minecraft.world.entity.player.Player;
+import net.neoforged.neoforge.event.tick.EntityTickEvent;
+import net.neoforged.neoforge.event.tick.ServerTickEvent;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
@@ -31,6 +34,22 @@ public final class ServerEvents {
     @SubscribeEvent
     static void tick(PlayerTickEvent.Post event) {
         if (event.getEntity() instanceof ServerPlayer player) Powers.tick(player);
+    }
+
+    /** Sandevistan: everything except players ticks five times slower. */
+    @SubscribeEvent
+    static void slow(EntityTickEvent.Pre event) {
+        var e = event.getEntity();
+        boolean client = e.level().isClientSide;
+        if ((client ? ClientFx.timeMode : Powers.timeMode) != 1 || e instanceof Player
+                || e.hasPassenger(p -> p instanceof Player)) return;
+        if (client ? ClientFx.HELD.containsKey(e.getId()) : Powers.isHeld(e)) return;
+        if (e.level().getGameTime() % 5 != 0) event.setCanceled(true);
+    }
+
+    @SubscribeEvent
+    static void sync(ServerTickEvent.Post event) {
+        if (event.getServer().getTickCount() % 10 == 0) Powers.syncTime(event.getServer());
     }
 
     @SubscribeEvent
