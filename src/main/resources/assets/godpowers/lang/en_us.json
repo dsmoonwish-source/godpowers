@@ -1,0 +1,10 @@
+{
+  "key.categories.godpowers": "God Powers",
+  "key.godpowers.laser": "Eye lasers (hold)",
+  "key.godpowers.grab": "Telekinesis: grab / release",
+  "key.godpowers.throw": "Telekinesis: throw",
+  "key.godpowers.smite": "Smite",
+  "key.godpowers.shockwave": "Shockwave",
+  "message.godpowers.on": "You are now a god",
+  "message.godpowers.off": "You are mortal again"
+}

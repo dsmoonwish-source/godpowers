@@ -1,0 +1,10 @@
+{
+  "key.categories.godpowers": "Силы бога",
+  "key.godpowers.laser": "Лазеры из глаз (удерживать)",
+  "key.godpowers.grab": "Телекинез: взять / отпустить",
+  "key.godpowers.throw": "Телекинез: бросить",
+  "key.godpowers.smite": "Кара молнией",
+  "key.godpowers.shockwave": "Ударная волна",
+  "message.godpowers.on": "Теперь вы бог",
+  "message.godpowers.off": "Вы снова смертны"
+}
