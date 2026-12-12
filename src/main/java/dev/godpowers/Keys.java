@@ -5,6 +5,8 @@ import org.lwjgl.glfw.GLFW;
 import com.mojang.blaze3d.platform.InputConstants;
 
 import net.minecraft.client.KeyMapping;
+import net.minecraft.resources.ResourceLocation;
+import net.neoforged.neoforge.client.event.RegisterGuiLayersEvent;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -13,11 +15,9 @@ import net.neoforged.neoforge.client.settings.KeyConflictContext;
 
 @EventBusSubscriber(modid = GodPowers.MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public final class Keys {
-    static final KeyMapping LASER = key("laser", GLFW.GLFW_KEY_R);
-    static final KeyMapping GRAB = key("grab", GLFW.GLFW_KEY_G);
+    static final KeyMapping USE = key("use", GLFW.GLFW_KEY_R);
+    static final KeyMapping NEXT = key("next", GLFW.GLFW_KEY_C);
     static final KeyMapping THROW = key("throw", GLFW.GLFW_KEY_V);
-    static final KeyMapping SMITE = key("smite", GLFW.GLFW_KEY_B);
-    static final KeyMapping SHOCKWAVE = key("shockwave", GLFW.GLFW_KEY_N);
 
     private static KeyMapping key(String name, int code) {
         return new KeyMapping("key.godpowers." + name, KeyConflictContext.IN_GAME,
@@ -26,10 +26,13 @@ public final class Keys {
 
     @SubscribeEvent
     static void register(RegisterKeyMappingsEvent event) {
-        event.register(LASER);
-        event.register(GRAB);
+        event.register(USE);
+        event.register(NEXT);
         event.register(THROW);
-        event.register(SMITE);
-        event.register(SHOCKWAVE);
+    }
+
+    @SubscribeEvent
+    static void layers(RegisterGuiLayersEvent event) {
+        event.registerAboveAll(ResourceLocation.fromNamespaceAndPath(GodPowers.MODID, "hud"), Hud::draw);
     }
 }

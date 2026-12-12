@@ -1,10 +1,18 @@
 {
   "key.categories.godpowers": "God Powers",
-  "key.godpowers.laser": "Eye lasers (hold)",
-  "key.godpowers.grab": "Telekinesis: grab / release",
-  "key.godpowers.throw": "Telekinesis: throw",
-  "key.godpowers.smite": "Smite",
-  "key.godpowers.shockwave": "Shockwave",
+  "key.godpowers.use": "Use ability",
+  "key.godpowers.next": "Next ability",
+  "key.godpowers.throw": "Throw (telekinesis)",
   "message.godpowers.on": "You are now a god",
-  "message.godpowers.off": "You are mortal again"
+  "message.godpowers.off": "You are mortal again",
+  "ability.godpowers.0": "Eye lasers (hold)",
+  "ability.godpowers.1": "Telekinesis",
+  "ability.godpowers.2": "Lightning",
+  "ability.godpowers.3": "Shockwave",
+  "ability.godpowers.4": "Stop time",
+  "ability.godpowers.5": "Slow time",
+  "ability.godpowers.6": "Speed up time",
+  "ability.godpowers.7": "Teleport",
+  "ability.godpowers.8": "Meteor",
+  "ability.godpowers.9": "Full heal"
 }

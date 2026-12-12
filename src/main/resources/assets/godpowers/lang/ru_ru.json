@@ -1,10 +1,18 @@
 {
   "key.categories.godpowers": "Силы бога",
-  "key.godpowers.laser": "Лазеры из глаз (удерживать)",
-  "key.godpowers.grab": "Телекинез: взять / отпустить",
-  "key.godpowers.throw": "Телекинез: бросить",
-  "key.godpowers.smite": "Кара молнией",
-  "key.godpowers.shockwave": "Ударная волна",
+  "key.godpowers.use": "Использовать способность",
+  "key.godpowers.next": "Следующая способность",
+  "key.godpowers.throw": "Бросить (телекинез)",
   "message.godpowers.on": "Теперь вы бог",
-  "message.godpowers.off": "Вы снова смертны"
+  "message.godpowers.off": "Вы снова смертны",
+  "ability.godpowers.0": "Лазеры из глаз (удерживать)",
+  "ability.godpowers.1": "Телекинез",
+  "ability.godpowers.2": "Молния",
+  "ability.godpowers.3": "Ударная волна",
+  "ability.godpowers.4": "Остановка времени",
+  "ability.godpowers.5": "Замедление времени",
+  "ability.godpowers.6": "Ускорение времени",
+  "ability.godpowers.7": "Телепорт",
+  "ability.godpowers.8": "Метеор",
+  "ability.godpowers.9": "Полное лечение"
 }
